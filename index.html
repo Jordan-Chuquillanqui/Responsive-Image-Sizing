@@ -3,9 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link href="css/grid.css" rel="stylesheet" type="text/css">
+    <link href="css/main.css" rel="stylesheet" type="text/css">
+    <title>Responsive Image Sizing</title>
 </head>
-<body>
-    
-</body>
+    <body>
+        <h1 class="hidden">Responsive Image Sizing</h1>
+        <section class="grid-con center-grid-con">
+            <h2 class="col-span-full">Picture Element</h2>
+            <picture class="col-start-2 col-end-4 m-col-span-full">
+                <source srcset="images/dr_nut_l.jpg" media="(min-width: 1200px)">
+                
+                <source srcset="images/dr_nut_m.jpg" media="(min-width: 768px)">
+                
+                <img src="images/dr_nut_s.jpg" alt="Friends drinking Dr Nut">
+            </picture>
+        </section>
+
+        <section class="grid-con center-grid-con">
+            <h2 class="col-span-full">Image Tag and srcset Attribute</h2>
+            <img class="col-span-full" 
+                src="images/dr_nut_1500.jpg" 
+                srcset="images/dr_nut_600.jpg 600w, 
+                        images/dr_nut_1000.jpg 1000w, 
+                        images/dr_nut_1500.jpg 1500w" 
+                sizes="100vw"
+                alt="Women drinking Dr Nut">
+        </section>
+
+        <section class="grid-con center-grid-con">
+            <h2 class="col-span-full">Background Image CSS</h2>
+            <div id="dr-nut" class="col-span-full"></div>
+        </section>
+        <script src="js/main.js"></script>   
+    </body>
 </html>
